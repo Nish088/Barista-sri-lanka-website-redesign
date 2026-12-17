@@ -36,7 +36,7 @@ A personal UI/UX design exploration focused on creating a modern, visually appea
 
 # Explore the Design
 
-- **Figma Design:** (https://www.figma.com/design/FVU5PiyTcPoziggidhl0dG/Barista-Sri-Lanka---Website-Redesign?node-id=0-1&t=tFCcputtZOPpqPqv-1))
+- **Figma Design:** (https://www.figma.com/design/FVU5PiyTcPoziggidhl0dG/Barista-Sri-Lanka---Website-Redesign?node-id=0-1&t=tFCcputtZOPpqPqv-1)
 - **Interactive Prototype:**(https://www.figma.com/proto/FVU5PiyTcPoziggidhl0dG/Barista-Sri-Lanka---Website-Redesign?page-id=0%3A1&node-id=2-2&p=f&viewport=728%2C-189%2C0.61&t=u40WfBSGD7pnFETp-1&scaling=min-zoom&content-scaling=fixed)
 
 # What I Learned
